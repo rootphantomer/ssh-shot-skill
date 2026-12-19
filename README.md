@@ -90,6 +90,21 @@ bash scripts/install.sh
 
 `install.sh` 会创建 `.venv` 并安装 paramiko 与 Pillow，然后调用 `scripts/build_termshot.sh` 编译 `.venv/bin/termshot-cjk`（内嵌裁剪版 Sarasa Mono SC 字体，中文不再变方框）。编译只在安装阶段需要 Go 1.24+；已存在二进制时会跳过。
 
+### 通过 npm 安装（GitHub Packages）
+
+先在项目或用户级 `.npmrc` 里指定 scope，并配置带 `read:packages` 权限的 token（不要把 token 提交进仓库）：
+
+```npmrc
+@rootphantomer:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
+
+```bash
+npm install -g @rootphantomer/ssh-shot-skill
+ssh-shot-install              # 安装 Python 依赖并编译 termshot-cjk，需要 Go 1.24+
+ssh-shot --help
+```
+
 ### 手动安装
 
 ```bash

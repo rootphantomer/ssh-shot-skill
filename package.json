@@ -1,0 +1,45 @@
+{
+  "name": "@rootphantomer/ssh-shot-skill",
+  "version": "0.1.0",
+  "description": "SSH 远程执行命令并把输出渲染成终端风格截图的 CLI / Agent Skill",
+  "license": "MIT",
+  "author": "rootphantomer <rootphantomer@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rootphantomer/ssh-shot-skill.git"
+  },
+  "homepage": "https://github.com/rootphantomer/ssh-shot-skill#readme",
+  "bugs": {
+    "url": "https://github.com/rootphantomer/ssh-shot-skill/issues"
+  },
+  "keywords": [
+    "ssh",
+    "screenshot",
+    "termshot",
+    "evidence",
+    "agent-skill"
+  ],
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "ssh-shot": "bin/ssh-shot.js",
+    "ssh-shot-install": "bin/ssh-shot-install.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "assets/fonts/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  }
+}
