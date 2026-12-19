@@ -105,6 +105,8 @@ ssh-shot-install              # 安装 Python 依赖并编译 termshot-cjk，需
 ssh-shot --help
 ```
 
+npm 包版本与 GitHub Release 标签一一对应（`v2.0.2` → `2.0.2`）；发布由 Release 事件触发，并校验 tag 与 `package.json` 版本一致。
+
 ### 手动安装
 
 ```bash

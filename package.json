@@ -1,6 +1,6 @@
 {
   "name": "@rootphantomer/ssh-shot-skill",
-  "version": "0.1.0",
+  "version": "2.0.2",
   "description": "SSH 远程执行命令并把输出渲染成终端风格截图的 CLI / Agent Skill",
   "license": "MIT",
   "author": "rootphantomer <rootphantomer@users.noreply.github.com>",
